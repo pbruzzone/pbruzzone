@@ -8,46 +8,6 @@ I’m a full‑stack developer involved in the entire software development lifec
 
 ---
 
-## 🛠 My Skills Set:
-
-### Frontend
-- ⚛️ React (Hooks, Context, Redux, Microfrontends)
-- 🅰️ Angular (Angular CLI, Services, RxJS)
-- 🧩 TypeScript
-- 🎨 HTML5 / CSS3 / Sass
-- 📦 Material UI / Bootstrap
-
-### Backend
-- 🟣 .NET (Framework & .NET Core / .NET 5+)
-- 🌐 ASP.NET MVC / Web API
-- 🔐 ASP.NET Identity
-- 🗄 Entity Framework
-- ⚡ Dapper
-- 🔄 AutoMapper
-- ☕ Java (Spring Boot, REST APIs, JPA/Hibernate)
-
-### Databases
-- 🗄 Microsoft SQL Server
-- 🐬 MySQL
-- 🐘 PostgreSQL
-- 🟥 Oracle Database
-
-### Architecture & Practices
-- 🧠 SOLID Principles
-- 🏗 Clean Architecture
-- 🌎 RESTful APIs
-- 🧩 Microservices
-- 🔄 Agile / Scrum
-
-### Tools & DevOps
-- 🐙 Git / GitHub / GitLab
-- 🐳 Docker
-- ☁️ Azure / Cloud Platforms
-- 🛠 CI/CD Pipelines
-- 📦 npm / Node.js
-
----
-
 ##  My Projects:
 
 ### 1. **The Secret Shop**
