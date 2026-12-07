@@ -54,7 +54,7 @@ Implementation of a car rental app based on a design provided in Figma. It inclu
 ##  Let's Connect:
 Feel free to reach out.
 
- **Email:** pablobr@live.com.ar  
+ **Email:** pablo.bruzzone@outlook.com.ar  
  
  [**Portfolio:**]: #
 
